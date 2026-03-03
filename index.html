@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Inicio</title>
+</head>
+
+
+<style>
+    textarea{
+        width: 300px;
+        height: 90px;
+    }
+
+    body{
+        padding: 0 20px;
+    }
+</style>
+<body>
+    <h1>Unete al Next Gen Hub</h1>
+    <p>El espacio donde los proyectos de 20-y-tantos
+    cobran vida. Registrate para conectar.</p>
+
+    <hr>
+
+    <main>
+        
+        <form action="">
+            <h2>Datos de Acceso</h2>
+
+            <label for="">Nombre de usuario (o Gamertang):</label><br>
+            <input style="width: 300px; height: 20px;" type="text"required
+                    oninvalid="this.setCustomValidity('Ingresa tus Nombres! 😠' )"
+                    oninput="this.setCustomValidity('')"><br><br>
+
+            <label for="">Correo Electronico:</label><br>
+            <input style="width: 300px; height: 20px;" type="email"required
+                    oninvalid="this.setCustomValidity('Ingresa tu Correo! 😠')"
+                    oninput="this.setCustomValidity('')"><br><br>
+
+            <label for="">Contraseña:</label><br>
+            <input style="width: 300px; height: 20px;" type="password"required
+                    oninvalid="this.setCustomValidity('Ingresa tu Contraseña! 😠')"
+                    oninput="this.setCustomValidity('')"><br><br>
+
+
+            <h2>Sobre ti</h2>
+            <label for="">¿Cual es tu enfoque principal?</label><br>
+            <select name="" id="" style="width: 300px; height: 30px;" >
+                <option value="" selected >Programacion / Tech</option>
+                <option value="">Python</option>
+                <option value="">Java</option>
+            </select><br><br>
+
+            <label for="">Nivel de Experiencia</label><br>
+            <label for=""><input type="radio">Explorando</label><br>
+            <label for=""><input type="radio">En proceso</label><br>
+            <label for=""><input type="radio">Ya monetizado</label><br><br>
+
+            <label for="">Cuentanos un poco sobre tu setup o metas:</label><br>
+            <textarea name="" id=""
+             placeholder="¿Que estas construyendo ahora mismo?"></textarea><br><br>
+
+            <button>Guradar Datos</button>
+
+        </form>
+
+    </main>
+</body>
+</html>
